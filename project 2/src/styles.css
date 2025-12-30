@@ -1,0 +1,163 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background: #111827;
+  padding: 15px 30px;
+  display: flex;
+  gap: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+nav a {
+  color: #f9fafb;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  height: 2px;
+  width: 0;
+  background: #38bdf8;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ===== PAGE CONTAINER ===== */
+div {
+  padding: 20px;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #38bdf8;
+}
+
+h3 {
+  color: #facc15;
+  margin-bottom: 8px;
+}
+
+h4 {
+  color: #a5f3fc;
+}
+
+/* ===== COMIC CARD ===== */
+.comic-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.comic-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== STATUS ===== */
+.available {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.borrowed {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #000;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+}
+
+/* ===== LINKS ===== */
+a {
+  color: #7dd3fc;
+}
+
+a:hover {
+  color: #38bdf8;
+}
+
+/* ===== DASHBOARDS ===== */
+.dashboard-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+/* ===== FINE ===== */
+.fine {
+  color: #f87171;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+button.delete {
+  background: #ef4444;
+  color: white;
+}
+
+button.delete:hover {
+  background: #dc2626;
+}
